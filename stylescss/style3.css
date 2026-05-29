@@ -1,0 +1,109 @@
+.privacidad {
+  background-color: white;
+}
+
+.como-funciona {
+  background-color: #f9fafb;
+}
+
+.pasos {
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+  flex-wrap: wrap;
+  margin-top: 40px;
+}
+
+.paso {
+  background-color: white;
+  width: 300px;
+  padding: 25px;
+  border-radius: 15px;
+  text-align: center;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+}
+
+.paso span {
+  font-size: 40px;
+  font-weight: bold;
+  color: #2563eb;
+}
+
+.paso h3 {
+  margin: 15px 0;
+}
+
+.paso p {
+  color: #6b7280;
+}
+
+.opiniones {
+  background-color: #eef4ff;
+}
+
+.opiniones .card h4 {
+  margin-top: 20px;
+  color: #2563eb;
+}
+.chatbot {
+  background-color: white;
+}
+
+.contenedor-chat {
+  width: 100%;
+  max-width: 500px;
+  margin: 0 auto;
+  background-color: #f9fafb;
+  border-radius: 20px;
+  overflow: hidden;
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.08);
+}
+
+.cabecera-chat {
+  background-color: #547cd3;
+  color: white;
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  padding: 20px;
+}
+
+.cabecera-chat img {
+  width: 50px;
+}
+
+.chat-info {
+  display: flex;
+  flex-direction: column;
+}
+
+.mensajes-chat {
+  height: 250px;
+  padding: 20px;
+  overflow-y: auto;
+}
+
+.mensaje-bot {
+  background-color: #dbeafe;
+  padding: 12px;
+  border-radius: 10px;
+  width: fit-content;
+  margin-bottom: 10px;
+}
+
+.entrada-chat {
+  display: flex;
+  gap: 10px;
+  padding: 20px;
+}
+
+.entrada-chat input {
+  flex: 1;
+  padding: 12px;
+  border-radius: 8px;
+  border: 1px solid #d1d5db;
+}
+
+.contacto {
+  background-color: #eef4ff;
+}

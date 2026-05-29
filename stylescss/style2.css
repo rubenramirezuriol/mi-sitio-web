@@ -1,0 +1,178 @@
+.telefono {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+}
+
+.pantalla {
+  background-color: white;
+  width: 300px;
+  padding: 25px;
+  border-radius: 25px;
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.1);
+}
+
+.hora {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.llamada-alerta {
+  background-color: #fee2e2;
+  padding: 20px;
+  border-radius: 15px;
+  margin-bottom: 20px;
+}
+
+.llamada-alerta h3 {
+  color: #dc2626;
+  margin-bottom: 10px;
+}
+
+.mensaje-info {
+  background-color: #dbeafe;
+  padding: 15px;
+  border-radius: 10px;
+  color: #1e40af;
+}
+
+.estadisticas {
+  background-color: white;
+  text-align: center;
+  padding: 20px;
+  font-weight: bold;
+  color: #2563eb;
+}
+
+.beneficios {
+  background-color: #f9fafb;
+}
+
+.funciones {
+  background-color: white;
+}
+
+.informacion {
+  background-color: #eef4ff;
+}
+
+.info-imagen {
+  width: 90%;
+  max-width: 900px;
+  margin: 40px auto;
+}
+
+.info-imagen img {
+  border-radius: 20px;
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.1);
+}
+
+.info-contenido {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 40px;
+  margin-top: 40px;
+}
+
+.info-texto {
+  flex: 1;
+}
+
+.info-texto p {
+  margin-bottom: 20px;
+  color: #4b5563;
+}
+
+.info-video {
+  flex: 1;
+}
+
+.info-video iframe {
+  width: 100%;
+  height: 300px;
+  border-radius: 15px;
+  border: none;
+}
+
+.historias-usuarios {
+  max-width: 1200px;
+  margin: 90px auto;
+  padding: 0 20px;
+}
+
+.contenedor-historias {
+  display: flex;
+  flex-direction: column;
+  gap: 80px;
+  margin-top: 50px;
+}
+
+.historia-fila {
+  display: flex;
+  align-items: center;
+  gap: 60px;
+}
+
+.historia-fila.fila-invertida {
+  flex-direction: row-reverse;
+}
+
+.historia-multimedia {
+  flex: 1;
+}
+
+.historia-texto {
+  flex: 1;
+  position: relative;
+}
+
+.comilla-decorativa {
+  font-size: 6rem;
+  font-family: serif;
+  color: #0056ff;
+  opacity: 0.1;
+  position: absolute;
+  top: -40px;
+  left: -10px;
+  line-height: 1;
+}
+
+.historia-texto h3 {
+  font-size: 1.6rem;
+  color: #1a1a1a;
+  line-height: 1.4;
+  margin-bottom: 10px;
+  font-weight: 600;
+}
+
+.autor-historias {
+  font-weight: bold;
+  color: #0056ff;
+  margin-bottom: 15px;
+  font-size: 1.1rem;
+}
+
+.descripcion-historias {
+  color: #555;
+  line-height: 1.6;
+  font-size: 1.05rem;
+}
+
+.img-opinion {
+  width: 100%;
+  max-height: 350px;
+  object-fit: cover;
+  border-radius: 16px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+}
+.video-opinion-wrapper {
+  width: 100%;
+  border-radius: 16px;
+  overflow: hidden;
+}
+
+.video-opinion-wrapper video {
+  width: 100%;
+  display: block;
+}

@@ -1,0 +1,111 @@
+.formulario {
+  max-width: 600px;
+  margin: 0 auto;
+  background-color: white;
+  padding: 30px;
+  border-radius: 20px;
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.08);
+}
+
+.campo {
+  margin-bottom: 20px;
+}
+
+.campo label {
+  display: block;
+  margin-bottom: 8px;
+  font-weight: bold;
+}
+
+.campo input,
+.campo select {
+  width: 100%;
+  padding: 12px;
+  border-radius: 8px;
+  border: 1px solid #d1d5db;
+}
+
+.check {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.footer {
+  background-color: #dbeafe;
+  padding: 50px 30px;
+}
+
+.footer-contenido {
+  display: flex;
+  justify-content: space-between;
+  gap: 40px;
+  flex-wrap: wrap;
+}
+
+.footer-info,
+.footer-redes,
+.footer-politicas {
+  flex: 1;
+  min-width: 250px;
+}
+
+.footer h3 {
+  margin-bottom: 15px;
+  color: #1e3a8a;
+}
+
+.footer p {
+  color: #4b5563;
+}
+
+.lista-footer {
+  list-style: none;
+}
+
+.lista-footer li {
+  margin-bottom: 10px;
+}
+
+.lista-footer a {
+  text-decoration: none;
+  color: #374151;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.lista-footer img {
+  width: 22px;
+}
+
+@media (max-width: 768px) {
+  .header {
+    flex-direction: column;
+    gap: 15px;
+    padding: 20px;
+  }
+
+  .nav {
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .hero {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .hero-botones {
+    justify-content: center;
+  }
+
+  .info-contenido {
+    flex-direction: column;
+  }
+
+  .footer-contenido {
+    flex-direction: column;
+  }
+}
